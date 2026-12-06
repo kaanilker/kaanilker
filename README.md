@@ -38,7 +38,7 @@
 
 ## Languages
 
-Turkish (native) · English (B1)
+Turkish (native) · English (B2)
 
 ## Contact
 
